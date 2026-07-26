@@ -1421,7 +1421,7 @@
       <div class="contract-card" style="cursor:default;text-align:left;">
         <div class="cc-label" data-i18n="fr_c2_label">From ceiling sales</div>
         <div class="cc-value" style="color:var(--accent-2);font-size:22px;">50%</div>
-        <div style="font-size:12px;color:var(--text-dim);line-height:1.5;margin-top:8px;" data-i18n="fr_c2_desc">When TOBE trades at or above $1 and someone buys vault TOBE at $1 (buy_from_vault), proceeds split 50/50 — half founder, half DAO.</div>
+        <div style="font-size:12px;color:var(--text-dim);line-height:1.5;margin-top:8px;" data-i18n="fr_c2_desc">When TOBE trades at or above $1 and someone buys vault TOBE at $1 (buy_from_vault), proceeds split 50/50 — half founder, half DAO. The founder\'s half is paid only on genuine new demand — round-trip trades earn them nothing.</div>
       </div>
       <div class="contract-card" style="cursor:default;text-align:left;">
         <div class="cc-label" data-i18n="fr_c3_label">When it applies</div>
@@ -1728,7 +1728,7 @@
         <div class="raydium-icon">5</div>
         <div class="raydium-body">
           <h4 data-i18n="ray_step5_title">Floor Protection + Pyth Peg</h4>
-          <p data-i18n-html="ray_step5_desc">The vault never drains below 30% of its baseline — even mid-flush. Combined with the on-chain Pyth oracle that powers <code style="color:var(--accent);font-size:12px;">buy_from_vault</code> and <code style="color:var(--accent);font-size:12px;">sell_to_vault</code>, $TOBE has both deep monotonically-growing liquidity AND a defended $1 peg in both directions. No keeper bot needed.</p>
+          <p data-i18n-html="ray_step5_desc">A flush can never drain the vault below 30% of its baseline — liquidity injection is floor-protected. Combined with the on-chain Pyth oracle that powers <code style="color:var(--accent);font-size:12px;">buy_from_vault</code> and <code style="color:var(--accent);font-size:12px;">sell_to_vault</code>, $TOBE has both deep monotonically-growing liquidity AND a defended $1 peg in both directions. No keeper bot needed.</p>
         </div>
       </div>
     </div>
